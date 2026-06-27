@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 零代码短视频生产工作流
 
 > **作者**: QClaw AI + 束长江  
@@ -52,6 +51,8 @@
 ## 效果演示
 
 ### EP001《雨夜怀表》- 逆光而行
+
+📺 **[下载演示视频](https://github.com/scj009999/short-video-workflow/releases/download/v1.0.0/EP001_demo.mp4)** (2.13MB)
 
 - **时长**: 1分51秒
 - **分辨率**: 720×1280 (竖屏)
@@ -223,7 +224,3 @@ MIT License - 可自由使用、修改、分发。
 ---
 
 *用AI赋能创作，让每个人都能成为导演。*
-=======
-# short-video-workflow
-???????????:??????AI???TTS???FFmpeg??
->>>>>>> c71b68eb38cc7aa9e9440708b4b3e12fbebc29b0
